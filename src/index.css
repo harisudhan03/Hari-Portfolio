@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prata&display=swap');
+
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+  /* background-color: #111827;
+  color: white; */
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.nav-link{
+  position: relative;
+  padding-bottom: 4px;
+  color: black;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0;
+  background-color: #38BDF8;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link:focus-visible::after {
+  width: 100%;
+}
+
+nav:has(~ #home:target) .nav-link[href="#home"]::after,
+nav:has(~ #about:target) .nav-link[href="#about"]::after,
+nav:has(~ #skills:target) .nav-link[href="#skills"]::after,
+nav:has(~ #project:target) .nav-link[href="#project"]::after, 
+nav:has(~ #resume:target) .nav-link[href="#resume"]::after, 
+nav:has(~ #certification:target) .nav-link[href="#certification"]::after,
+nav:has(~ #education:target) .nav-link[href="#education"]::after,
+nav:has(~ #contact:target) .nav-link[href="#contact"]::after {
+  width: 100%;
+}
+
+.mobile-menu {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(-10px);
+
+  transition:
+    max-height 0.4s ease,
+    opacity 0.3s ease,
+    transform 0.3s ease;
+
+  transition: all 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+
+}
+.mobile-menu.open {
+  max-height: 500px; 
+  opacity: 1;
+  transform: translateY(0);
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+.skill-card {
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+  box-shadow 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.skill-card:hover {
+  background-color: #38BDF8;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 20px 0 #38BDF8;
+  transform: scale(1.09) translateY(-3px);
+  transition: 0.3s;
+}
+
+.navbar a{
+  color: white;
+}
+.navbar a::after{
+  background-color: #38BDF8;
+}
+.navbar a.active{
+  color: #38BDF8;
+}
