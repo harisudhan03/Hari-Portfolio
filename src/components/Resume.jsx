@@ -1,4 +1,4 @@
-import React from 'react'
+import React from "react";
 import { FaArrowTrendUp } from "react-icons/fa6";
 import { MdOutlineFileDownload } from "react-icons/md";
 import { MdOutlineRemoveRedEye } from "react-icons/md";
@@ -68,10 +68,7 @@ export const Resume = () => {
                 </div>
               </div>
               <div className="p-2 ml-2">
-                <a
-                  href="/Harisudhan_Mern Full stack developer.pdf"
-                  target="_blank"
-                >
+                <a href="/Harisudhan_resume.pdf" target="_blank">
                   <div className="w-70 h-10 md:w-90 md:h-10 border rounded border-[#38BDF8] text-[#38BDF8] font-semibold hover:bg-[#38BDF8] hover:text-black transition-all duration-600 ease-in-out my-2 cursor-pointer flex justify-center items-center gap-2">
                     <MdOutlineRemoveRedEye className="w-5 h-5" />
                     Preview Resume
@@ -130,16 +127,13 @@ export const Resume = () => {
                       <div className="flex justify-center items-center gap-2">
                         <FaArrowTrendUp /> <span>Downloads: 127</span>
                       </div>
-                      <span>PDF • 1.5 MB</span>
+                      <span>PDF • 447 kB</span>
                     </div>
                   </div>
                 </div>
               </div>
               <div className="p-2 ml-2">
-                <a
-                  href="/Harisudhan_Mern Full stack developer.pdf"
-                  download="resume.pdf"
-                >
+                <a href="/Harisudhan_resume.pdf" download="resume.pdf">
                   <div className="w-70 h-10 md:w-90 md:h-10 border border-gray-500 bg-[#38BDF8] text-black font-semibold hover:bg-[#0d1425] hover:border-[#38BDF8] hover:text-[#38BDF8] transition-all duration-600 ease-in-out rounded my-2 cursor-pointer flex justify-center items-center gap-2">
                     <MdOutlineFileDownload className="w-5 h-5" />
                     Download PDF Resume
@@ -152,4 +146,4 @@ export const Resume = () => {
       </div>
     </div>
   );
-}
+};

@@ -12,12 +12,12 @@ const Education = () => {
         <div data-aos="fade-up" data-aos-anchor-placement="center-bottom">
           <div className="w-80 h-80 p-2 md:p-0 md:w-2xl md:h-40 lg:w-5xl lg:h-30 border-2 border-slate-500 hover:text-[#38BDF8] hover:border-[#38BDF8] rounded cursor-pointer hover:shadow-[0_15px_20px_#38BDF8] hover:scale-110 hover:-translate-y-[-3px] transition-all duration-600 ease-in-out">
             <div className="flex flex-col md:flex-row gap-5 md:gap-10 p-3 md:p-7 justify-center items-center">
-              <div className="">
+              <div>
                 <span>
                   <IoSchoolSharp className="w-30 h-10 md:w-10 md:h-10 text-[#38BDF8]" />
                 </span>
               </div>
-              <div className="">
+              <div>
                 <h1 className="font-semibold text-2xl">
                   BCA - Dr. SNS Rajalakshmi College of Arts & Science,
                   Coimbatore
@@ -33,13 +33,13 @@ const Education = () => {
         <div data-aos="fade-up" data-aos-anchor-placement="top-bottom">
           <div className="w-80 h-70 p-2 md:p-0 md:w-2xl md:h-40 lg:w-5xl lg:h-30 border-2 border-slate-500 hover:text-[#38BDF8] hover:border-[#38BDF8] rounded cursor-pointer hover:shadow-[0_15px_20px_#38BDF8] hover:scale-110 hover:-translate-y-[-3px] transition-all duration-600 ease-in-out">
             <div className="flex flex-col md:flex-row gap-5 md:gap-10 p-3 md:p-7 items-center">
-              <div className="">
+              <div>
                 <span>
                   <FaSchool className="w-30 h-10 md:w-10 md:h-10 text-[#38BDF8]" />
                 </span>
               </div>
-              <div className="">
-                <h1 className="font-semibold text-2xl">
+              <div>
+                <h1 className="font-semibold text-2xl mt-2 md:mt-0">
                   HSC - NSKP Higher Secondary School,Theni Gudalur
                 </h1>
                 <p className="text-lg">
@@ -51,14 +51,14 @@ const Education = () => {
         </div>
 
         <div data-aos="fade-up" data-aos-anchor-placement="top-bottom">
-          <div className="w-80 h-60 p-2 md:p-0 md:w-2xl md:h-40 lg:w-5xl lg:h-30 border-2 border-slate-500 hover:text-[#38BDF8] hover:border-[#38BDF8] rounded cursor-pointer hover:shadow-[0_15px_20px_#38BDF8] hover:scale-110 hover:-translate-y-[-3px] transition-all duration-600 ease-in-out">
+          <div className="w-80 h-65 p-2 md:p-0 md:w-2xl md:h-40 lg:w-5xl lg:h-30 border-2 border-slate-500 hover:text-[#38BDF8] hover:border-[#38BDF8] rounded cursor-pointer hover:shadow-[0_15px_20px_#38BDF8] hover:scale-110 hover:-translate-y-[-3px] transition-all duration-600 ease-in-out">
             <div className="flex flex-col md:flex-row gap-5 md:gap-10 p-3 md:p-7 items-center">
-              <div className="">
+              <div>
                 <span>
                   <FaSchool className="w-30 h-10 md:w-10 md:h-10 text-[#38BDF8]" />
                 </span>
               </div>
-              <div className="">
+              <div>
                 <h1 className="font-semibold text-2xl mt-2 md:mt-0">
                   SSLC - NSKP Higher Secondary School,Theni Gudalur
                 </h1>

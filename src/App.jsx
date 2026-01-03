@@ -19,7 +19,7 @@ function App() {
     AOS.init({
       duration: 800,
       easing: 'ease-in-out',
-      once: false, // scroll up pannina repeat aaga vendam
+      once: false, 
     });
     setTimeout(() => {
       AOS.refresh();

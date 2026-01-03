@@ -1,6 +1,5 @@
-import React from 'react'
-import { motion} from "framer-motion";
-
+import React from "react";
+import { motion } from "framer-motion";
 
 const About = () => {
   return (
@@ -87,6 +86,6 @@ const About = () => {
       </div>
     </section>
   );
-}
+};
 
-export default About
+export default About;
